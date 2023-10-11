@@ -1,4 +1,4 @@
-### Seguimiento
+### Proyecto Vinilos
 - [Inicio](Home)
 ### Inception
 - [Backlog](Backlog)

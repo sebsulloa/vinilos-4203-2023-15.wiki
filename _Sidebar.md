@@ -1,6 +1,6 @@
 **Proyecto Vinilos**
 - [Inicio](Home)
-**### Inception**
+** Inception**
 - [Backlog](Backlog)
 - [Diseño UX](Diseño_UX)
 - [Reuniones](Reuniones)

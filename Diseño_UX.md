@@ -1,6 +1,8 @@
 **Diseño en Figma**
 
-https://www.figma.com/file/8aHFNRr1twMmVNNxzuncP8/Aplicaciones-m%C3%B3viles-(nuevo)?type=design&node-id=9922-24901&mode=design&t=cR7Z1icvq70djSfr-0
+https://www.figma.com/file/7UE8JhFm6fR8v1seNeDBvz/MISW4203?type=design&node-id=54595%3A66&mode=design&t=rqCxvVEw0jwFpmEe-1
 
 **Resumen UX**
-![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/124332836/4164f3a9-7f5d-4766-9d19-44d71a377a58)
+
+
+![demo_app](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/1066029f-b7af-4f31-9b8c-d130fe4501c6)

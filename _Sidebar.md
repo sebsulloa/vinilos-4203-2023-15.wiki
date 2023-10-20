@@ -4,15 +4,18 @@
 **Inception**
 - [Backlog](Backlog)
 - [Diseño UX](Diseño_UX)
-> - [Diseño UX HU01](Diseno_UX_HU01)
-> - [Diseño UX HU02](Diseno_UX_HU02)
-> - [Diseño UX HU03](Diseno_UX_HU03)
-> - [Diseño UX HU04](Diseno_UX_HU04)
-> - [Diseño UX HU05](Diseno_UX_HU05)
-> - [Diseño UX HU06](Diseno_UX_HU06)
-> - [Diseño UX HU07](Diseno_UX_HU07)
-> - [Diseño UX HU08](Diseno_UX_HU08)
 - [Reuniones](Reuniones)
+
+**Diseño UX por HU**
+- [Diseño UX HU01](Diseno_UX_HU01)
+- [Diseño UX HU02](Diseno_UX_HU02)
+- [Diseño UX HU03](Diseno_UX_HU03)
+- [Diseño UX HU04](Diseno_UX_HU04)
+- [Diseño UX HU05](Diseno_UX_HU05)
+- [Diseño UX HU06](Diseno_UX_HU06)
+- [Diseño UX HU07](Diseno_UX_HU07)
+- [Diseño UX HU08](Diseno_UX_HU08)
+
 ***
 **Sprint 1**
 ***

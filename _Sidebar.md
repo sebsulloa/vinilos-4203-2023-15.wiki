@@ -18,6 +18,7 @@
 
 ***
 **Sprint 1**
+- [Estrategia de pruebas](Estrategia_pruebas_SP01)
 ***
 **Sprint 2**
 ***

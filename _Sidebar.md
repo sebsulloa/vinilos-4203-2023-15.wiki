@@ -19,6 +19,7 @@
 ***
 **Sprint 1**
 - [Estrategia de pruebas](Estrategia_pruebas_SP01)
+- [Retrospectiva Inception](Retrospectiva_inception)
 ***
 **Sprint 2**
 ***

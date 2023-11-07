@@ -25,6 +25,7 @@
 - [Resultados de pruebas](Resultado_pruebas_SP01)
 ***
 **Sprint 2**
+- [Burndown Chart SP1](Burndown_chart_SP1)
 ***
 **Sprint 3**
 ***

@@ -26,6 +26,7 @@
 ***
 **Sprint 2**
 - [Burndown Chart SP1](Burndown_chart_SP1)
+- [Retrospectiva SP1](Retrospectiva_SP1)
 ***
 **Sprint 3**
 ***

@@ -25,6 +25,7 @@
 - [Resultados de pruebas](Resultado_pruebas_SP01)
 ***
 **Sprint 2**
+- [Reuniones SP2](Reuniones_SP2)
 - [Burndown Chart SP1](Burndown_chart_SP1)
 - [Retrospectiva SP1](Retrospectiva_SP1)
 ***

@@ -66,12 +66,12 @@ En cuando a la especificación de los emuladores Android, se utilizarán en vers
   
 ## 2.4. TNT (Técnicas, Niveles y Tipos) de pruebas
 
-| Nivel  | **Tipo ** | **Técnica ** | **Objetivo ** |
+| Nivel  | **Tipo** | **Técnica** | **Objetivo** |
 | --- | --- | --- | --- |
-| **Unidad ** | Funcional  | Pruebas unitarias (Instrumentales) | Implementar pruebas unitarias para el listado de álbumes y artistas que cubran al menos el 40% del código correspondiente, con el fin de mejorar la calidad y la fiabilidad de la APP. |
-| **Integración ** | Funcional  | Pruebas E2E,API de automatización: Compose Test  | Identificar errores en la funcionalidad de listar álbumes |
-| **Integración ** | Funcional  | Pruebas E2E,API de automatización: Compose Test | Identificar errores en la funcionalidad de listar artistas |
-| **Sistema ** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de listar álbumes |
+| **Unidad** | Funcional  | Pruebas unitarias (Instrumentales) | Implementar pruebas unitarias para el listado de álbumes y artistas que cubran al menos el 40% del código correspondiente, con el fin de mejorar la calidad y la fiabilidad de la APP. |
+| **Integración** | Funcional  | Pruebas E2E,API de automatización: Compose Test  | Identificar errores en la funcionalidad de listar álbumes |
+| **Integración** | Funcional  | Pruebas E2E,API de automatización: Compose Test | Identificar errores en la funcionalidad de listar artistas |
+| **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de listar álbumes |
 | **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de listar artistas |
 
   

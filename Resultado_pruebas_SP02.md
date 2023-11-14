@@ -93,8 +93,8 @@ A continuación, se proporciona la descripción junto con los resultados obtenid
 
 Errores reportados en el repositorio: [Pruebas sobre ViewModel no están funcionando en Android 8 (Oreo) · Issue #41 · sebsulloa/vinilos-4203-2023-15 (github.com)](https://github.com/sebsulloa/vinilos-4203-2023-15/issues/41)
 
-  1.
-## Versión Pie 9
+
+## 2.2. Versión Pie 9
 
 | **Prueba** | **Resultado** |
 | --- | --- |
@@ -103,8 +103,8 @@ Errores reportados en el repositorio: [Pruebas sobre ViewModel no están funcion
 | **Álbumes Unitarias sobre ViewModel** ||
 | **Artistas Unitarias sobre ViewModel** ||
 
-  1.
-## Versión Q 10
+
+## 2.3. Versión Q 10
 
 | **Prueba** | **Resultado** |
 | --- | --- |
@@ -113,8 +113,8 @@ Errores reportados en el repositorio: [Pruebas sobre ViewModel no están funcion
 | **Álbumes Unitarias sobre ViewModel** ||
 | **Artistas Unitarias sobre ViewModel** ||
 
-  1.
-## Versión R 11
+
+## 2.4. Versión R 11
 
 | **Prueba** | **Resultado** |
 | --- | --- |
@@ -123,8 +123,8 @@ Errores reportados en el repositorio: [Pruebas sobre ViewModel no están funcion
 | **Álbumes Unitarias sobre ViewModel** ||
 | **Artistas Unitarias sobre ViewModel** ||
 
-  1.
-## Versión S 12
+
+## 2.5. Versión S 12
 
 | **Prueba** | **Resultado** |
 | --- | --- |
@@ -133,8 +133,8 @@ Errores reportados en el repositorio: [Pruebas sobre ViewModel no están funcion
 | **Álbumes Unitarias sobre ViewModel** ||
 | **Artistas Unitarias sobre ViewModel** ||
 
-  1.
-## Versión Tiramisu 13
+
+## 2.6. Versión Tiramisu 13
 
 | **Prueba** | **Resultado** |
 | --- | --- |

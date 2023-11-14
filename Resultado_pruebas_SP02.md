@@ -98,47 +98,47 @@ Errores reportados en el repositorio: [Pruebas sobre ViewModel no están funcion
 
 | **Prueba** | **Resultado** |
 | --- | --- |
-| **Álbumes E2E** | ![](RackMultipart20231114-1-3jekil_html_d08a0a6e8c6768e2.png) |
-| **Artistas E2E** | ![](RackMultipart20231114-1-3jekil_html_aaf8960a865df5de.png) |
-| **Álbumes Unitarias sobre ViewModel** | ![](RackMultipart20231114-1-3jekil_html_c2f9791541892e75.png) |
-| **Artistas Unitarias sobre ViewModel** | ![](RackMultipart20231114-1-3jekil_html_a53e3dffbb1701f2.png) |
+| **Álbumes E2E** ||
+| **Artistas E2E** ||
+| **Álbumes Unitarias sobre ViewModel** ||
+| **Artistas Unitarias sobre ViewModel** ||
 
   1.
 ## Versión Q 10
 
 | **Prueba** | **Resultado** |
 | --- | --- |
-| **Álbumes E2E** | ![](RackMultipart20231114-1-3jekil_html_b9939f8f41245dab.png) |
-| **Artistas E2E** | ![](RackMultipart20231114-1-3jekil_html_1f3b35e595231e3e.png) |
-| **Álbumes Unitarias sobre ViewModel** | ![](RackMultipart20231114-1-3jekil_html_35416568f045ba86.png) |
-| **Artistas Unitarias sobre ViewModel** | ![](RackMultipart20231114-1-3jekil_html_1c98c5cec6915cfe.png) |
+| **Álbumes E2E** ||
+| **Artistas E2E** ||
+| **Álbumes Unitarias sobre ViewModel** ||
+| **Artistas Unitarias sobre ViewModel** ||
 
   1.
 ## Versión R 11
 
 | **Prueba** | **Resultado** |
 | --- | --- |
-| **Álbumes E2E** | ![](RackMultipart20231114-1-3jekil_html_f7d252086ad77d53.png) |
-| **Artistas E2E** | ![](RackMultipart20231114-1-3jekil_html_fa9a95f2f24af370.png) |
-| **Álbumes Unitarias sobre ViewModel** | ![](RackMultipart20231114-1-3jekil_html_487c8d64936e08da.png) |
-| **Artistas Unitarias sobre ViewModel** | ![](RackMultipart20231114-1-3jekil_html_a66eb388e2c909e.png) |
+| **Álbumes E2E** ||
+| **Artistas E2E** ||
+| **Álbumes Unitarias sobre ViewModel** ||
+| **Artistas Unitarias sobre ViewModel** ||
 
   1.
 ## Versión S 12
 
 | **Prueba** | **Resultado** |
 | --- | --- |
-| **Álbumes E2E** | ![](RackMultipart20231114-1-3jekil_html_4607715fd8d5097.png) |
-| **Artistas E2E** | ![](RackMultipart20231114-1-3jekil_html_d8803eea5c1f983.png) |
-| **Álbumes Unitarias sobre ViewModel** | ![](RackMultipart20231114-1-3jekil_html_91ca6316bce51879.png) |
-| **Artistas Unitarias sobre ViewModel** | ![](RackMultipart20231114-1-3jekil_html_b9663c6c1f834137.png) |
+| **Álbumes E2E** ||
+| **Artistas E2E** ||
+| **Álbumes Unitarias sobre ViewModel** ||
+| **Artistas Unitarias sobre ViewModel** ||
 
   1.
 ## Versión Tiramisu 13
 
 | **Prueba** | **Resultado** |
 | --- | --- |
-| **Álbumes E2E** | ![](RackMultipart20231114-1-3jekil_html_b291301fc7fb1f4f.png) |
-| **Artistas E2E** | ![](RackMultipart20231114-1-3jekil_html_dab3e4d7799a8c41.png) |
-| **Álbumes Unitarias sobre ViewModel** | ![](RackMultipart20231114-1-3jekil_html_5c08bc3054a7de8e.png) |
-| **Artistas Unitarias sobre ViewModel** | ![](RackMultipart20231114-1-3jekil_html_d7e04c7a3c21917d.png) |
+| **Álbumes E2E** ||
+| **Artistas E2E** ||
+| **Álbumes Unitarias sobre ViewModel** ||
+| **Artistas Unitarias sobre ViewModel** ||

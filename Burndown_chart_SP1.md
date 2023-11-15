@@ -1,5 +1,5 @@
 
-![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/3f44dc0c-f1fa-4a27-ba16-48fae7ae766a)
+![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/124001251/8a28f12f-0b08-4f24-9a0d-11c9760fac09)
 
 
 [Análisis]

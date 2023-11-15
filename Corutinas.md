@@ -1,6 +1,6 @@
-**Corrutinas en el código**
+**Corutinas en el código**
 
-Escenacialmente, hicimos uso de las corrutinas en los llamados al backend a través de la API. Estas implementaciones se ven reflejadas particularmente en dos lugares.
+Escenacialmente, hicimos uso de las corutinas en los llamados al backend a través de la API. Estas implementaciones se ven reflejadas particularmente en dos lugares.
 
 1. Servicios: Uso de retrofit, sandwich y suspend
 

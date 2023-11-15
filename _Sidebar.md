@@ -30,6 +30,9 @@
 - [Retrospectiva SP1](Retrospectiva_SP1)
 - [Estrategia de pruebas](Estrategia_pruebas_SP02)
 - [Resultados de pruebas](Resultado_pruebas_SP02)
+- [Micro-optimizaciones](Micro-optimizaciones)
+- [Perfilamiento](Perfilamiento)
+
 ***
 **Sprint 3**
 ***

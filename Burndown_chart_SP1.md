@@ -1,7 +1,7 @@
 
 ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/124001251/8a28f12f-0b08-4f24-9a0d-11c9760fac09)
 
-## Refelxión de la Estimación y del Brundown Chart
+## Reflexión de la Estimación y del Brundown Chart
 
 Durante los primeros 5 días del sprint, se evidenció una falta de progreso en las Historias de Usuario. Esto se atribuye al proceso de familiarización con el lenguaje de programación Kotlin y con los patrones que debían aplicarse. Este periodo inicial, destinado a la adaptación y comprensión, generó la desaceleración del progreso planificado.
 

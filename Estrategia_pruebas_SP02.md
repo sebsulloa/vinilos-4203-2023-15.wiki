@@ -6,7 +6,7 @@
 Vinilos
 
 ##   1.2. **Versión:**
- 1.0
+ 2.0
 
 ##   1.3. **Descripción:** 
 Vinilos es una aplicación móvil que brinda a sus usuarios información musical. Principalmente muestra información sobre álbumes de música, canciones, artistas y coleccionistas de canciones.
@@ -15,6 +15,9 @@ Vinilos es una aplicación móvil que brinda a sus usuarios información musical
 
 - Ver listado de álbumes
 - Ver listado de artistas
+- Consultar la información detallada de un álbum
+- Consultar listado de coleccionistas
+- Crear un álbum
 
 ##  1.5. **Diagrama de clases**
 
@@ -38,13 +41,18 @@ Vinilos es una aplicación móvil que brinda a sus usuarios información musical
 
 - Identificar errores en la funcionalidad de listar álbumes.
 - Identificar errores en la funcionalidad de listar artistas.
-- Implementar pruebas unitarias para el listado de álbumes y artistas que cubran al menos el 40% del código correspondiente, con el fin de mejorar la calidad y la fiabilidad de la APP.
+- Identificar errores en la funcionalidad de listar Coleccionistas.
+- Identificar errores en la funcionalidad de Consultar la información detallada de un álbum.
+- Identificar errores en la funcionalidad de Crear un álbum
+- Implementar pruebas unitarias para las 5 funcionalidades mencionadas en los anteriores objetivos. Estas deben cubrir al menos el 40% del código correspondiente, con el fin de mejorar la calidad y la fiabilidad de la APP.
 
   
 ## 2.2. Duración de la iteración de pruebas
 
-Para la primera iteración de pruebas se contará con 4 horas diarias entre los días 30 de octubre y 3 de noviembre.
-
+### Sprint 1
+Para la primera iteración de pruebas en el **sprint 1**, se contará con 4 horas diarias entre los días 30 de octubre y 3 de noviembre.
+### Sprint 2
+Para la segunda iteración de pruebas en el **sprint 2**, se contará con 4 horas diarias entre los días 13 de noviembre y 17 de noviembre.
   
 ## 2.3. Presupuesto para pruebas
 
@@ -72,6 +80,7 @@ En cuando a la especificación de los emuladores Android, se utilizarán en vers
   
 ## 2.4. TNT (Técnicas, Niveles y Tipos) de pruebas
 
+### Sprint 1
 | Nivel  | **Tipo** | **Técnica** | **Objetivo** |
 | --- | --- | --- | --- |
 | **Unidad** | Funcional  | Pruebas unitarias (Instrumentales) | Implementar pruebas unitarias para el listado de álbumes y artistas que cubran al menos el 40% del código correspondiente, con el fin de mejorar la calidad y la fiabilidad de la APP. |
@@ -79,14 +88,24 @@ En cuando a la especificación de los emuladores Android, se utilizarán en vers
 | **Integración** | Funcional  | Pruebas E2E,API de automatización: Compose Test | Identificar errores en la funcionalidad de listar artistas |
 | **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de listar álbumes |
 | **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de listar artistas |
-
+### Sprint 2
+| Nivel  | **Tipo** | **Técnica** | **Objetivo** |
+| --- | --- | --- | --- |
+| **Unidad** | Funcional  | Pruebas unitarias (Instrumentales) | Implementar pruebas unitarias para las funcionalidades: Listar coleccionistas, Crear un álbum y Consultar la información detallada de un álbum. Deben cubrir al menos el 40% del código correspondiente, con el fin de mejorar la calidad y la fiabilidad de la APP. |
+| **Integración** | Funcional  | Pruebas E2E,API de automatización: Compose Test  | Identificar errores en la funcionalidad de listar coleccionistas|
+| **Integración** | Funcional  | Pruebas E2E,API de automatización: Compose Test | Identificar errores en la funcionalidad de Crear un álbum |
+| **Integración** | Funcional  | Pruebas E2E,API de automatización: Compose Test | Identificar errores en la funcionalidad de Consultar la información detallada de un álbum |
+| **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de listar coleccionistas |
+| **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de Crear un álbum |
+| **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de Consultar la información detallada de un álbum |
   
 ## 2.5. Distribución de esfuerzo
 
 Debido a la alta capacidad de desarrollo disponible en el equipo, se optará por una estrategia de pruebas piramidal, donde se les dará prioridad a las pruebas unitarias sobre las pruebas automatizadas y finalmente las manuales. Estas dos últimas se emplearán principalmente para asegurar la calidad y la fiabilidad en las diferentes versiones de Android.
 
-Al contar con cuatro ingenieros, se espera tener una buena base de pruebas para validar la calidad de la plataforma. La descripción del esfuerzo a lo largo de la primera iteración se puede ver a continuación.
+Al contar con cuatro ingenieros, se espera tener una buena base de pruebas para validar la calidad de la plataforma. La descripción del esfuerzo a lo largo de las iteraciones se puede ver a continuación.
 
+### Sprint 1
  | **Ingenieros** | --|
 | --- | --- |
 | **Día 1 – 30 de octubre** | **1 hora por ingeniero** - Creación de pruebas unitarias de la funcionalidad que cada ingeniero desarrolló.|
@@ -95,4 +114,13 @@ Al contar con cuatro ingenieros, se espera tener una buena base de pruebas para 
 | **Día 4 – 2 de noviembre** | **1 hora por ingeniero** - Ejecución de pruebas E2E creadas en Compose Test en las diferentes versiones de Android.|
 | **Día 5 – 3 de noviembre** | **1 hora por ingeniero** - Pruebas manuales sobre las funcionalidades implementadas en la primera iteración. |
 
-Los recursos computacionales se utilizarán en la misma medida que se ejecuten las pruebas. Para esta primera iteración no se contemplará el uso de pruebas automáticas.
+### Sprint 1
+ | **Ingenieros** | --|
+| --- | --- |
+| **Día 1 – 13 de noviembre** | **1 hora por ingeniero** - Creación de pruebas unitarias de la funcionalidad que cada ingeniero desarrolló.|
+| **Día 2 – 14 de noviembre** | **1 hora por ingeniero** - Creación de pruebas E2E utilizando Compose Test para verificar las funcionalidades |
+| **Día 3 – 15 de noviembre** | **1 hora por ingeniero** - Continuar la creación de pruebas E2E utilizando Compose Test y ejecutar las pruebas  |
+| **Día 4 – 16 de noviembre** | **1 hora por ingeniero** - Continuar la ejecución de pruebas E2E creadas en Compose Test en las diferentes versiones de Android.|
+| **Día 5 – 17 de noviembre** | **1 hora por ingeniero** - Pruebas manuales sobre las funcionalidades implementadas en la segunda iteración en conjunto con la primera iteración. |
+
+NOTA: Los recursos computacionales se utilizarán en la misma medida que se ejecuten las pruebas. Para la iteración 1 y 2 no se contemplará el uso de pruebas automáticas.

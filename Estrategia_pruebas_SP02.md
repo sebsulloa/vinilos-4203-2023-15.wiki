@@ -2,25 +2,31 @@
 
 # 1. Aplicación Bajo Pruebas
 
-  1.1. **Nombre de la aplicación:** Vinilos
-  1.2. **Versión:** 1.0
-  1.3. **Descripción:** Vinilos es una aplicación móvil que brinda a sus usuarios información musical. Principalmente muestra información sobre álbumes de música, canciones, artistas y coleccionistas de canciones.
-  1.4. **Funcionalidades Core**
+##   1.1. **Nombre de la aplicación:** 
+Vinilos
+
+##   1.2. **Versión:**
+ 1.0
+
+##   1.3. **Descripción:** 
+Vinilos es una aplicación móvil que brinda a sus usuarios información musical. Principalmente muestra información sobre álbumes de música, canciones, artistas y coleccionistas de canciones.
+
+##   1.4. **Funcionalidades Core**
 
 - Ver listado de álbumes
 - Ver listado de artistas
 
-  1.5. **Diagrama de clases**
+##  1.5. **Diagrama de clases**
 
 ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/9dc14f89-1f18-4a3b-bedb-bb835f942acb)
 
 
-  1.6. **Diagrama de componentes**
+##   1.6. **Diagrama de componentes**
 
 ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/0eb3413e-ae50-4f0f-856f-a0c1ecece190)
 
 
-  1.7. **Diagrama de despliegue**
+##   1.7. **Diagrama de despliegue**
 
 ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/e181438e-f3db-42d9-97de-374baf766199)
 

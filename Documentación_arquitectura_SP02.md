@@ -7,9 +7,9 @@
 
 **Diagrama de componentes**
  
-![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/ea12422b-c083-48c9-8053-8c8d0311ef53)
 
- 
+![Vinilos Architecture-Component Diagram drawio](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/1655cc28-fcfb-4eef-b94b-2941e984072e)
+
 **Diagrama de despliegue (paquetes)**
  
  

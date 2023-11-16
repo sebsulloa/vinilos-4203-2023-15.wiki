@@ -113,7 +113,6 @@ A continuación, se presenta la descripción junto con los resultados obtenidos 
 4. Diligenciar todos los campos.
 5. Oprimir el botón Create Album.
 5. Validar la existencia de retroalimentación por parte de la app, indicando que el Álbum fue creado exitosamente.
-6. Regresar al listado de Albums y validar la existencia del nuevo álbum.
 
 #### Resultados
 | **Version de OS** | **Resultado** |

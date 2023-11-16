@@ -188,7 +188,7 @@ A continuación, se presenta la descripción junto con los resultados obtenidos 
 
 | **Prueba** | **Resultado** |
 | --- | --- |
-| **Álbumes E2E** |  ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/4ed63e2e-2218-4b3e-b009-4d37d5c728e9)|
+| **Álbumes E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/7abc2168-4f33-43e4-88a1-7995cc4da440) |
 | **Artistas E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/e1dad417-6ee4-41ba-849a-b4704ba98533) |
 | **Álbumes Unitarias sobre ViewModel** |![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/2e19fdd8-8106-4190-9e1f-6dca611a7a0a)|
 | **Artistas Unitarias sobre ViewModel** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/04aa37d7-675e-4483-b6f8-822f5712a6c5)|
@@ -200,7 +200,7 @@ Errores reportados en el repositorio: [Pruebas sobre ViewModel no están funcion
 
 | **Prueba** | **Resultado** |
 | --- | --- |
-| **Álbumes E2E** |![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/c6cc21e3-41e5-4100-9b20-5e136d20a1a1)|
+| **Álbumes E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/c7679579-4994-47d9-99a5-02338cb909a6) |
 | **Artistas E2E** |![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/b38ed678-4a71-4501-acf4-7a11fb391f82)|
 | **Álbumes Unitarias sobre ViewModel** |![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/c56d1527-dddd-4ef6-8a49-eb2e17438a38)|
 | **Artistas Unitarias sobre ViewModel** |![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/074ffdb3-4321-4bdb-a1b4-5b2bdf037af2)|
@@ -210,7 +210,7 @@ Errores reportados en el repositorio: [Pruebas sobre ViewModel no están funcion
 
 | **Prueba** | **Resultado** |
 | --- | --- |
-| **Álbumes E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/b4b99ef8-f8b7-4eb2-a0be-93f431c89102) |
+| **Álbumes E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/e999b789-58bd-47da-ab95-c7f802730b39) |
 | **Artistas E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/0ff919e9-ce0a-4b5c-a11a-0268ca5d7a6c) |
 | **Álbumes Unitarias sobre ViewModel** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/4ec9b7ce-9222-4347-a3eb-b1c94a333188) |
 | **Artistas Unitarias sobre ViewModel** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/aa79febc-e4be-4397-87a3-46f824255b6d) |
@@ -220,7 +220,7 @@ Errores reportados en el repositorio: [Pruebas sobre ViewModel no están funcion
 
 | **Prueba** | **Resultado** |
 | --- | --- |
-| **Álbumes E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/e06cc2b2-df83-400d-a239-220c54aefbdd) |
+| **Álbumes E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/2190f977-acde-474a-a5f1-9cd6abaf781e) |
 | **Artistas E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/4c775744-2568-4297-abec-6667ff81011b) |
 | **Álbumes Unitarias sobre ViewModel** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/339cfa5b-2782-4c04-bf85-ec94183d34c8) |
 | **Artistas Unitarias sobre ViewModel** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/fd4643e5-d945-4d97-bdc2-0f852fa988db) |
@@ -230,7 +230,7 @@ Errores reportados en el repositorio: [Pruebas sobre ViewModel no están funcion
 
 | **Prueba** | **Resultado** |
 | --- | --- |
-| **Álbumes E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/48a42c86-157b-4eaf-ad95-1db72e0a889c) |
+| **Álbumes E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/68a33082-2be6-44e3-a421-98b398ba0208) |
 | **Artistas E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/f06777fe-c968-4e29-ace0-c6074ddd69c6) |
 | **Álbumes Unitarias sobre ViewModel** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/de5a23d9-a712-4afe-a6bd-7bed07bea0c1) |
 | **Artistas Unitarias sobre ViewModel** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/e490a821-e711-4205-945f-8da3f4ffe71f) |
@@ -240,7 +240,7 @@ Errores reportados en el repositorio: [Pruebas sobre ViewModel no están funcion
 
 | **Prueba** | **Resultado** |
 | --- | --- |
-| **Álbumes E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/d228a428-2d96-4e0d-802a-a0058de3e033) |
+| **Álbumes E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/645825c5-3425-4de3-917f-7ef3d5d42956) |
 | **Artistas E2E** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/c25daea0-c166-4f48-a8e6-233fde068550) |
 | **Álbumes Unitarias sobre ViewModel** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/c4c30c40-2859-4654-9274-0b54a6cc60f7) |
 | **Artistas Unitarias sobre ViewModel** | ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/6fd95d11-63e6-4594-b5bf-99e4e9b2da7f) |

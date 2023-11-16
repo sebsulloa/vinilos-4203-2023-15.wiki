@@ -15,4 +15,14 @@ Para los pasos 3, 5 y 6 se hará una revisión sobre el consumo de memoria, CPU 
 
 # **Perfilamiento, resultados y conclusiones**
 
+**Dispositivo 1**
+
+![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/37bfc39d-9338-4b49-927e-527ed96d3bfc)
+
+**Dispositivo 2**
+
+
+
+**Dispositivo 3**
+
 ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/f0f5e568-6e1e-4395-9453-daf82e607699)

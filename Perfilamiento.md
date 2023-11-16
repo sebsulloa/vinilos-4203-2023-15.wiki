@@ -13,4 +13,4 @@ Para el perfilamiento de la aplicación Vinilos se realizarán los siguientes pa
 
 Para los pasos 3, 5 y 6 se hará una revisión sobre el consumo de memoria, CPU y consumo de red en este punto. Particularmente porque es necesario acceder a recursos externos de la aplicación.
 
-# **Perfilamiento, resultados y conclusiones **
+# **Perfilamiento, resultados y conclusiones**

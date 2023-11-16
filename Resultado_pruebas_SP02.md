@@ -181,7 +181,7 @@ A continuación, se presenta la descripción junto con los resultados obtenidos 
 ![WhatsApp Image 2023-11-15 at 4 33 29 PM (2) (Small)](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/124001251/63edb5e6-cd56-4e07-9ebb-9afee7e80b90)
 
   
-# 2. Resultados pruebas E2E y unitarias
+# 2. Resultados pruebas E2E y unitarias (Funcionalidades SP1 y SP2)
 
 ## 2.1. Versión Oreo 8.1
 

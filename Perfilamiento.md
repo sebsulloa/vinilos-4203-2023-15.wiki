@@ -1,4 +1,4 @@
-**Etapas perfilamiento**
+# **Etapas perfilamiento**
 
 Para el perfilamiento de la aplicación Vinilos se realizarán los siguientes pasos en 3 dispositivos diferentes, con el objetivo de analizar el consumo de memoria, CPU, batería y estado de red durante la ejecución de las diferentes funcionalidades.
 
@@ -12,3 +12,5 @@ Para el perfilamiento de la aplicación Vinilos se realizarán los siguientes pa
 8. Ingresar al listado de coleccionistas.
 
 Para los pasos 3, 5 y 6 se hará una revisión sobre el consumo de memoria, CPU y consumo de red en este punto. Particularmente porque es necesario acceder a recursos externos de la aplicación.
+
+# **Perfilamiento, resultados y conclusiones **

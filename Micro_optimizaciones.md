@@ -28,3 +28,6 @@ Se sustituyó Kapt por KSP, dado que KSP realiza el análisis directo del códig
 ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/124001251/3d891d5d-8a74-4a1c-bc56-be125caeccba)
 
 Se realizo el cambio de value a long value para evitar alocación innecesaria.
+
+
+Pull-Request con las modificaciones realizadas para estos cambios: https://github.com/sebsulloa/vinilos-4203-2023-15/pull/50

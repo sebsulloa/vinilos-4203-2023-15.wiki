@@ -114,7 +114,7 @@ Al contar con cuatro ingenieros, se espera tener una buena base de pruebas para 
 | **Día 4 – 2 de noviembre** | **1 hora por ingeniero** - Ejecución de pruebas E2E creadas en Compose Test en las diferentes versiones de Android.|
 | **Día 5 – 3 de noviembre** | **1 hora por ingeniero** - Pruebas manuales sobre las funcionalidades implementadas en la primera iteración. |
 
-### Sprint 1
+### Sprint 2
  | **Ingenieros** | --|
 | --- | --- |
 | **Día 1 – 13 de noviembre** | **1 hora por ingeniero** - Creación de pruebas unitarias de la funcionalidad que cada ingeniero desarrolló.|

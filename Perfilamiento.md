@@ -17,12 +17,19 @@ Para los pasos 3, 5 y 6 se hará una revisión sobre el consumo de memoria, CPU 
 
 **Dispositivo 1**
 
-![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/37bfc39d-9338-4b49-927e-527ed96d3bfc)
+![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/559565d4-fb76-402d-819c-1532abe16dff)
 
 **Dispositivo 2**
 
+![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/cd8d0f63-aadf-43cf-881e-74872c82b811)
 
 
 **Dispositivo 3**
 
 ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/f0f5e568-6e1e-4395-9453-daf82e607699)
+
+
+**Conclusiones**
+
+Durante el perfilamiento de la aplicación pudimos observar el consumo de CPU, memoria y batería. A pesar de ser una aplicación pequeña podemos resaltar el uso mínimo de CPU y de batería durante la ejecución de las funcionalidades básicas. 
+Por una parte, la CPU sólo se incrementa en el momento en el que se refrescan los datos de cada uno de los listados. Esto se ve particularmente reflejado cuando se ingresa a una nueva página o cuando se hace scroll-down en cualquiera de los listados.

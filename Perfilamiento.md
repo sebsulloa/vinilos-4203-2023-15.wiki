@@ -33,3 +33,5 @@ Para los pasos 3, 5 y 6 se hará una revisión sobre el consumo de memoria, CPU 
 
 Durante el perfilamiento de la aplicación pudimos observar el consumo de CPU, memoria y batería. A pesar de ser una aplicación pequeña podemos resaltar el uso mínimo de CPU y de batería durante la ejecución de las funcionalidades básicas. 
 Por una parte, la CPU sólo se incrementa en el momento en el que se refrescan los datos de cada uno de los listados. Esto se ve particularmente reflejado cuando se ingresa a una nueva página o cuando se hace scroll-down en cualquiera de los listados.
+
+Por otro lado, el uso de memoria incrementa a medida que se ingresan a nuevos listados ya que los datos son almacenados en memoria. Esto puede mejorar en el futuro con la implementación de paginación en el backend, con el objetivo de sólo pedir los datos iniciales de cada lista. Luego, cuando se empieza el desplazamiento sobre cada listado es cuando se pueden ir obteniendo los siguientes datos. 

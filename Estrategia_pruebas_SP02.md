@@ -26,7 +26,7 @@ Vinilos es una aplicación móvil que brinda a sus usuarios información musical
 
 ##   1.6. **Diagrama de componentes**
 
-![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/0eb3413e-ae50-4f0f-856f-a0c1ecece190)
+![Vinilos Architecture-Component Diagram drawio](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/1655cc28-fcfb-4eef-b94b-2941e984072e)
 
 
 ##   1.7. **Diagrama de despliegue**

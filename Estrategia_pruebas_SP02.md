@@ -124,3 +124,8 @@ Al contar con cuatro ingenieros, se espera tener una buena base de pruebas para 
 | **Día 5 – 17 de noviembre** | **1 hora por ingeniero** - Pruebas manuales sobre las funcionalidades implementadas en la segunda iteración en conjunto con la primera iteración. |
 
 NOTA: Los recursos computacionales se utilizarán en la misma medida que se ejecuten las pruebas. Para la iteración 1 y 2 no se contemplará el uso de pruebas automáticas.
+
+
+# 3. Análisis del desempeño
+
+Disponible en el perfilamiento: https://github.com/sebsulloa/vinilos-4203-2023-15/wiki/Perfilamiento

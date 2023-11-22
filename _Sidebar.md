@@ -38,5 +38,14 @@
 ***
 **Sprint 3**
 - [Reuniones SP3](Reuniones_SP3)
+- [Burndown Chart y Reflexión Estimación SP2](Burndown_chart_SP2)
+- [Retrospectiva SP1](Retrospectiva_SP2)
+- [Documentación de arquitectura](Documentación_arquitectura_SP03)
+- [Estrategia de pruebas](Estrategia_pruebas_SP03)
+- [Resultados de pruebas](Resultado_pruebas_SP03)
+- [Micro-optimizaciones](Micro_optimizaciones_SP03)
+- [Perfilamiento](Perfilamiento_SP03)
+- [Corutinas](Corutinas_SP03)
+- [Prácticas consumo memoria](Practicas_memoria_SP03)
 ***
 

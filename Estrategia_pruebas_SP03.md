@@ -45,8 +45,11 @@ Vinilos es una aplicación móvil que brinda a sus usuarios información musical
 - Identificar errores en la funcionalidad de listar álbumes.
 - Identificar errores en la funcionalidad de listar artistas.
 - Identificar errores en la funcionalidad de listar Coleccionistas.
-- Identificar errores en la funcionalidad de Consultar la información detallada de un álbum.
-- Identificar errores en la funcionalidad de Crear un álbum
+- Identificar errores en la funcionalidad de consultar la información detallada de un álbum.
+- Identificar errores en la funcionalidad de consultar la información detallada de un artista.
+- Identificar errores en la funcionalidad de consultar la información detallada de un coleccionista.
+- Identificar errores en la funcionalidad de crear un álbum
+- Identificar errores en la funcionalidad de asociar un track a un álbum.
 - Implementar pruebas unitarias para las 5 funcionalidades mencionadas en los anteriores objetivos. Estas deben cubrir al menos el 40% del código correspondiente, con el fin de mejorar la calidad y la fiabilidad de la APP.
 
   

@@ -46,6 +46,7 @@
 - [Micro-optimizaciones](Micro_optimizaciones_SP03)
 - [Perfilamiento](Perfilamiento_SP03)
 - [Corutinas](Corutinas_SP03)
+- [Accesibilidad](Accesibilidad)
 - [Prácticas consumo memoria](Practicas_memoria_SP03)
 ***
 

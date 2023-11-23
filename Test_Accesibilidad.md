@@ -9,16 +9,17 @@
 
 **Errores encontrados**
 
-Descripciones de elementos
-[0,2190][346,2400]
-Hay varios elementos con la misma descripción.
-El texto hablado de este elemento en el que se puede hacer clic: "Albums" es idéntico al de otros 1 elementos.
+* Descripciones de elementos
 
-Texto no expuesto **No se toma en cuenta este error debido a que es relacionado con el texto en el cover del álbum**
+  [0,2190][346,2400]
+  Hay varios elementos con la misma descripción.
+  El texto hablado de este elemento en el que se puede hacer clic: "Albums" es idéntico al de otros 1 elementos.
 
-[0,1193][1080,1382]
-Posible texto detectado: ooete
-Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible. 
+* Texto no expuesto **No se toma en cuenta este error debido a que es relacionado con el texto en el cover del álbum**
+
+  [0,1193][1080,1382]
+  Posible texto detectado: ooete
+  Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible. 
 
 [report1.txt](https://github.com/sebsulloa/vinilos-4203-2023-15/files/13453791/report1.txt)
 [report2.txt](https://github.com/sebsulloa/vinilos-4203-2023-15/files/13453792/report2.txt)

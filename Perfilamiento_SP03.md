@@ -18,6 +18,7 @@ Para el perfilamiento de la aplicación Vinilos se realizarán los siguientes pa
 # **Perfilamiento, resultados y conclusiones**
 
 **Dispositivo 1**
+![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/5ae922e9-6c4b-4c51-ae0f-10c274b11ab7)
 
 
 **Dispositivo 2**

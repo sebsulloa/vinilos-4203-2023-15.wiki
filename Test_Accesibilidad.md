@@ -1,4 +1,4 @@
-# **Screenshots generados por la aplicación de Test de Accesibilidad**
+**Screenshots generados por la aplicación de Test de Accesibilidad**
 
 ![screen1 (Small)](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/4f03a503-b309-43cb-b97e-4de9044ea6a2)
 ![screen2 (Small)](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/d735c07d-e442-4584-abef-5289450fa862)

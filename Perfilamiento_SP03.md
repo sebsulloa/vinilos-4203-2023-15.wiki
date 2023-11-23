@@ -32,4 +32,9 @@ Para el perfilamiento de la aplicación Vinilos se realizarán los siguientes pa
 
 **Conclusiones**
 
+Las pruebas de profiler y app inspection realizadas en Android Studio proporcionaron valiosa información sobre el rendimiento de la aplicación bajo diferentes escenarios. En general, la aplicación mostró un comportamiento eficiente en términos de uso de la CPU, con la notable excepción de los momentos en que se realizan desplazamientos sobre listados, lo que coincide con la descarga de diversas imágenes de Internet.
+
+El análisis del rendimiento reveló que los picos de CPU están directamente relacionados con la carga de imágenes durante la navegación por listados. Este hallazgo sugiere que optimizar la descarga y el manejo de imágenes podría ser una área clave de mejora para reducir la carga en la CPU y mejorar la experiencia del usuario durante la navegación.
+
+Además, se observó un uso eficiente de la librería Room para almacenar datos JSON en DAOs, permitiendo un acceso fluido a la información incluso en modo fuera de línea. Sin embargo, como práctica actual, se guardaron casi todos los listados del backend, lo que resultó en un crecimiento considerable en la base de datos local y un aumento en el consumo de memoria. Para futuras implementaciones, se recomienda una selección más cuidadosa de los datos a almacenar localmente, considerando únicamente aquellos necesarios para la experiencia del usuario y evitando un crecimiento innecesario de la base de datos y la utilización excesiva de memoria.
 

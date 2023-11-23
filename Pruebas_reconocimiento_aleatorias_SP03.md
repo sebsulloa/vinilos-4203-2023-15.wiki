@@ -1442,3 +1442,4 @@ Events injected: 1000
 :Dropped: keys=1 pointers=0 trackballs=0 flips=5 rotations=0
 ## Network stats: elapsed time=18092ms (0ms mobile, 0ms wifi, 18092ms not connected)
 // Monkey finished
+###

@@ -1,8 +1,8 @@
 Mediante la ejecución del siguiente comando se ejecutaron las pruebas monkeys
 `adb shell monkey -p com.misw.vinilos -v -v -v 1000 > E:\Users\User\Documents\uniandes\your_report_file.txt`
 
-Se genero un reporte de resultos con el siguiente resultado:
-### 
+### Se genero un reporte de resultos con el siguiente resultado:
+
   bash arg: -p
   bash arg: com.misw.vinilos
   bash arg: -v
@@ -1440,6 +1440,5 @@ Sleeping for 0 milliseconds
 Events injected: 1000
 :Sending rotation degree=0, persist=false
 :Dropped: keys=1 pointers=0 trackballs=0 flips=5 rotations=0
-## Network stats: elapsed time=18092ms (0ms mobile, 0ms wifi, 18092ms not connected)
+Network stats: elapsed time=18092ms (0ms mobile, 0ms wifi, 18092ms not connected)
 // Monkey finished
-###

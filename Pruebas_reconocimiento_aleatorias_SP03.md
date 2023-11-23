@@ -4,4 +4,4 @@ Mediante la ejecución del siguiente comando se ejecutó el monkey
 Se adjunta el reporte de la ejecución del monkey
 [your_report_file.txt](https://github.com/sebsulloa/vinilos-4203-2023-15/files/13445688/your_report_file.txt)
 
-En general, al herramienta de monkey testing se ejecutó exitosamente y se generar 1000 eventos.
+En general, la herramienta de monkey testing se ejecutó exitosamente y se generaron 1000 eventos.

@@ -13,6 +13,7 @@
 ![screen6 (Small)](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/48d268d0-e41e-405a-8021-c595d0f587a2)
 
 **Errores encontrados**
+
 Descripciones de elementos
 [0,2190][346,2400]
 Hay varios elementos con la misma descripción.

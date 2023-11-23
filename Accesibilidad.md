@@ -6,4 +6,5 @@
 * Android Lint no hace mayor referencia a componentes creados a través de Compose.
 
 **Evidencia uso de accesibilidad**
+
 ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/ee3c4708-af16-4fc8-85d1-9d6d1d9fef80)

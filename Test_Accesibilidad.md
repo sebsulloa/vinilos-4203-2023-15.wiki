@@ -1,0 +1,6 @@
+![screen1](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/96c559cc-23d1-471b-924c-88b9e87f4287)
+![screen2](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/e48dce9c-ba09-4f27-b61f-399414d47091)
+![screen3](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/a9e4861f-7f83-41c7-91a2-fd5597193998)
+![screen4](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/cfb8961b-879c-4a3c-b0d6-51be5525b2ec)
+![screen5](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/3b9bd515-8ccc-4c12-929c-741af2c9a252)
+![screen6](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/fe58104e-4f8c-4f35-88e3-377e4ca4cf43)

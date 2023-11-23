@@ -15,6 +15,7 @@ Hay varios elementos con la misma descripción.
 El texto hablado de este elemento en el que se puede hacer clic: "Albums" es idéntico al de otros 1 elementos.
 
 Texto no expuesto **No se toma en cuenta este error debido a que es relacionado con el texto en el cover del álbum**
+
 [0,1193][1080,1382]
 Posible texto detectado: ooete
 Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible. 

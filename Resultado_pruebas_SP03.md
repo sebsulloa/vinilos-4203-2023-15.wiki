@@ -180,8 +180,85 @@ A continuación, se presenta la descripción junto con los resultados obtenidos 
 
 ![WhatsApp Image 2023-11-15 at 4 33 29 PM (2) (Small)](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/124001251/63edb5e6-cd56-4e07-9ebb-9afee7e80b90)
 
+## 1.3. Sprint 3
+### 1.3.1. Pruebas para la Funcionalidad de Crear track válido
+A continuación, se presenta la descripción junto con los resultados obtenidos de la prueba manual realizada sobre la funcionalidad de **Asociar track con álbum** con datos validos. La prueba fue ejecutada en diferentes versiones de Android.
+
+#### Pasos
+1. Abrir la aplicación.
+2. Navegar a la sección Álbumes.
+3. Seleccionar el primer álbum.
+4. Presionar el action button para abrir la creación del track .
+5. Diligenciar el formulario de creación del track.
+6. Presionar el botón de crear.
+7. Validar snackbar con mensaje exitoso es visible.
+
+#### Resultados
+| **Version de OS** | **Resultado** |
+| --- | --- |
+| Android Oreo 8.1 | Track creado, prueba correcta |
+| Android Pie 9 | Track creado, prueba correcta |
+| Android Q 10 | Track creado, prueba correcta |
+| Android R 11 | Track creado, prueba correcta |
+| Android S 12 | Track creado, prueba correcta |
+| Android Tiramisu 13 | Track creado, prueba correcta |
+
+#### Evidencia
+![Captura de pantalla 2023-11-22 212218](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/aafe9f64-8e4f-4f2f-8abe-fc67d0d036d1)
+
+
+### 1.3.2. Pruebas para la Funcionalidad de Consultar la información detallada de un artista
+
+A continuación, se presenta la descripción junto con los resultados obtenidos de la prueba manual realizada en la funcionalidad de **Consultar la información detallada de un álbum** en distintas versiones de Android.
+
+#### Pasos de prueba
+
+1. Abrir la aplicación.
+2. Navegar a la sección de Álbums.
+3. Verificar que existan de albums en el listado.
+3. Seleccionar el primer álbum en el listado.
+4. Validar que se abra un nuevo _screen_ con el detalle del album: Release Date, Description, Genre, Record Label, Listado de Tracks, Listado de Artists.
+5. Girar la pantalla, el mismo contenido debe estar visible.
+
+#### Resultados
+| **Version de OS** | **Resultado** |
+| --- | --- |
+| Android Oreo 8.1 | Información detallada correcta |
+| Android Pie 9 | Información detallada correcta |
+| Android Q 10 | Información detallada correcta |
+| Android R 11 | Información detallada correcta|
+| Android S 12 | Información detallada correcta |
+| Android Tiramisu 13 | Información detallada correcta |
+
+#### Evidencia
+
+### 1.3.3. Pruebas para la Funcionalidad de Consultar la información detallada de un collecionista
+
+A continuación, se presenta la descripción junto con los resultados obtenidos de la prueba manual realizada en la funcionalidad de **Consultar la información detallada de un álbum** en distintas versiones de Android.
+
+#### Pasos de prueba
+
+1. Abrir la aplicación.
+2. Navegar a la sección de Álbums.
+3. Verificar que existan de albums en el listado.
+3. Seleccionar el primer álbum en el listado.
+4. Validar que se abra un nuevo _screen_ con el detalle del album: Release Date, Description, Genre, Record Label, Listado de Tracks, Listado de Artists.
+5. Girar la pantalla, el mismo contenido debe estar visible.
+
+#### Resultados
+| **Version de OS** | **Resultado** |
+| --- | --- |
+| Android Oreo 8.1 | Información detallada correcta |
+| Android Pie 9 | Información detallada correcta |
+| Android Q 10 | Información detallada correcta |
+| Android R 11 | Información detallada correcta|
+| Android S 12 | Información detallada correcta |
+| Android Tiramisu 13 | Información detallada correcta |
+#### Evidencia
+
+![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/ec6b866e-2953-448c-bb93-98b571ac7aff)
   
-# 2. Resultados pruebas E2E y unitarias (Funcionalidades SP1 y SP2)
+# 2. Resultados pruebas E2E y unitarias (Funcionalidades SP1, SP2 y SP3)
 
 ## 2.1. Versión Oreo 8.1
 

@@ -209,15 +209,15 @@ A continuación, se presenta la descripción junto con los resultados obtenidos 
 
 ### 1.3.2. Pruebas para la Funcionalidad de Consultar la información detallada de un artista
 
-A continuación, se presenta la descripción junto con los resultados obtenidos de la prueba manual realizada en la funcionalidad de **Consultar la información detallada de un álbum** en distintas versiones de Android.
+A continuación, se presenta la descripción junto con los resultados obtenidos de la prueba manual realizada en la funcionalidad de **Consultar la información detallada de un artista** en distintas versiones de Android.
 
 #### Pasos de prueba
 
 1. Abrir la aplicación.
-2. Navegar a la sección de Álbums.
-3. Verificar que existan de albums en el listado.
-3. Seleccionar el primer álbum en el listado.
-4. Validar que se abra un nuevo _screen_ con el detalle del album: Release Date, Description, Genre, Record Label, Listado de Tracks, Listado de Artists.
+2. Navegar a la sección de artistas.
+3. Verificar que existan de artistas en el listado.
+3. Seleccionar el primer artista en el listado.
+4. Validar que se abra un nuevo _screen_ con el detalle del artista: Birth Date, Description y Listado de Albums.
 5. Girar la pantalla, el mismo contenido debe estar visible.
 
 #### Resultados
@@ -232,17 +232,20 @@ A continuación, se presenta la descripción junto con los resultados obtenidos 
 
 #### Evidencia
 
+![Captura de pantalla 2023-11-22 213414](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/f6e80a37-d31a-439a-ba14-c207b819e777)
+
+
 ### 1.3.3. Pruebas para la Funcionalidad de Consultar la información detallada de un collecionista
 
-A continuación, se presenta la descripción junto con los resultados obtenidos de la prueba manual realizada en la funcionalidad de **Consultar la información detallada de un álbum** en distintas versiones de Android.
+A continuación, se presenta la descripción junto con los resultados obtenidos de la prueba manual realizada en la funcionalidad de **Consultar la información detallada de un coleccionista** en distintas versiones de Android.
 
 #### Pasos de prueba
 
 1. Abrir la aplicación.
-2. Navegar a la sección de Álbums.
-3. Verificar que existan de albums en el listado.
-3. Seleccionar el primer álbum en el listado.
-4. Validar que se abra un nuevo _screen_ con el detalle del album: Release Date, Description, Genre, Record Label, Listado de Tracks, Listado de Artists.
+2. Navegar a la sección de Coleccionistas.
+3. Verificar que existan de coleccionistas en el listado.
+3. Seleccionar el primer coleccionista en el listado.
+4. Validar que se abra un nuevo _screen_ con el detalle del coleccionista: Phone number, Email y Listado de artistas favoritos.
 5. Girar la pantalla, el mismo contenido debe estar visible.
 
 #### Resultados
@@ -254,6 +257,7 @@ A continuación, se presenta la descripción junto con los resultados obtenidos 
 | Android R 11 | Información detallada correcta|
 | Android S 12 | Información detallada correcta |
 | Android Tiramisu 13 | Información detallada correcta |
+
 #### Evidencia
 
 ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/43980173/ec6b866e-2953-448c-bb93-98b571ac7aff)

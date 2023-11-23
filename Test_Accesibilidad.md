@@ -1,6 +1,8 @@
-![screen1](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/96c559cc-23d1-471b-924c-88b9e87f4287)
-![screen2](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/e48dce9c-ba09-4f27-b61f-399414d47091)
-![screen3](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/a9e4861f-7f83-41c7-91a2-fd5597193998)
-![screen4](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/cfb8961b-879c-4a3c-b0d6-51be5525b2ec)
-![screen5](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/3b9bd515-8ccc-4c12-929c-741af2c9a252)
-![screen6](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/fe58104e-4f8c-4f35-88e3-377e4ca4cf43)
+# **Screenshots generados por la aplicación de Test de Accesibilidad**
+
+![screen1 (Small)](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/4f03a503-b309-43cb-b97e-4de9044ea6a2)
+![screen2 (Small)](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/d735c07d-e442-4584-abef-5289450fa862)
+![screen3 (Small)](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/5244de45-1696-497b-b849-1c276010f417)
+![screen4 (Small)](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/ae96a012-90f6-400e-9b39-3ec45a258381)
+![screen5 (Small)](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/189933ac-36fe-4a73-b4a1-c64b7afe99fa)
+![screen6 (Small)](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/48d268d0-e41e-405a-8021-c595d0f587a2)

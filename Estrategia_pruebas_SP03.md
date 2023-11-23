@@ -61,7 +61,7 @@ Para la primera iteración de pruebas en el **sprint 1**, se contará con 4 hora
 ### Sprint 2
 Para la segunda iteración de pruebas en el **sprint 2**, se contará con 4 horas diarias entre los días 13 de noviembre y 17 de noviembre.
 ### Sprint 3
-Para la tercera iteración de pruebas en el **sprint 3**, se contará con 4 horas diarias entre los días 20 de noviembre y 1 de diciembre.
+Para la tercera iteración de pruebas en el **sprint 3**, se contará con 4 horas diarias entre los días 27 de noviembre y 1 de diciembre.
   
 ## 2.3. Presupuesto para pruebas
 
@@ -146,6 +146,14 @@ Al contar con cuatro ingenieros, se espera tener una buena base de pruebas para 
 
 NOTA: Los recursos computacionales se utilizarán en la misma medida que se ejecuten las pruebas. Para la iteración 1 y 2 no se contemplará el uso de pruebas automáticas.
 
+### Sprint 2
+ | **Ingenieros** | --|
+| --- | --- |
+| **Día 1 – 27 de noviembre** | **1 hora por ingeniero** - Creación de pruebas unitarias de la funcionalidad que cada ingeniero desarrolló.|
+| **Día 2 – 28 de noviembre** | **1 hora por ingeniero** - Creación de pruebas E2E utilizando Compose Test para verificar las funcionalidades |
+| **Día 3 – 29 de noviembre** | **1 hora por ingeniero** -  Preparación de pruebas con Monkeys y Rippers sobre las 8 funcionalidades |
+| **Día 4 – 30 de noviembre** | **1 hora por ingeniero** -  Ejecución de pruebas Monkeys y Rippers |
+| **Día 5 – 1 de diciembre** | **1 hora por ingeniero 1 y 2** - Pruebas manuales sobre las funcionalidades implementadas en la segunda iteración en conjunto con la primera iteración. **1 hora por ingeniero 3 y 4** - Ejecución y análisis de pruebas Monkeys y Rippers |
 
 # 3. Análisis del desempeño
 

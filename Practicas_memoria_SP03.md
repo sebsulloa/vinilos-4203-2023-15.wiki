@@ -2,7 +2,8 @@ Para esta iteración se realizaron cambios en el procesamiento de artistas y col
 
 ![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/34bfccd8-a89c-42a1-899c-665ef265f7a0)
 
-**Overdraw**
+### **GPU Overdraw**
+
 Se hizo una revisión de GPU Overdraw con las herramientas de desarrollador nativas de Android, y en términos generales para futuros desarrollos debemos tener en cuenta la renderización de imágenes e iconos, ya que son los que más presentan una sobre-rederización.
 
 ![Screenshot_20231123_182818_Vinilos (Small)](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/123520441/601014ed-f4b1-47d1-9ee0-c05a7721557b)

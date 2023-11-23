@@ -146,7 +146,7 @@ Al contar con cuatro ingenieros, se espera tener una buena base de pruebas para 
 
 NOTA: Los recursos computacionales se utilizarán en la misma medida que se ejecuten las pruebas. Para la iteración 1 y 2 no se contemplará el uso de pruebas automáticas.
 
-### Sprint 2
+### Sprint 3
  | **Ingenieros** | --|
 | --- | --- |
 | **Día 1 – 27 de noviembre** | **1 hora por ingeniero** - Creación de pruebas unitarias de la funcionalidad que cada ingeniero desarrolló.|

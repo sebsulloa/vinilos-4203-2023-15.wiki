@@ -1,4 +1,4 @@
-![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/124001251/eed07e3b-3407-49a6-97b7-bbd90ab60d69)
+![image](https://github.com/sebsulloa/vinilos-4203-2023-15/assets/124001251/62fea3d5-3ec2-4e8c-b626-acb6d458a7a3)
 
 ## Reflexión de la Estimación y del Brundown Chart
 

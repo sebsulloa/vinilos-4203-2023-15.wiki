@@ -1,4 +1,5 @@
 
+
 # Estrategia de pruebas
 
 # 1. Aplicación Bajo Pruebas
@@ -52,6 +53,7 @@ Vinilos es una aplicación móvil que brinda a sus usuarios información musical
 - Identificar errores en la funcionalidad de crear un álbum
 - Identificar errores en la funcionalidad de asociar un track a un álbum.
 - Implementar pruebas unitarias para las 8 funcionalidades mencionadas en los anteriores objetivos. Estas deben cubrir al menos el 40% del código correspondiente, con el fin de mejorar la calidad y la fiabilidad de la APP.
+- Identificar problemas de accesibilidad relacionados con textos, colores, imágenes y descripciones.
 
   
 ## 2.2. Duración de la iteración de pruebas
@@ -119,6 +121,8 @@ En cuando a la especificación de los emuladores Android, se utilizarán en vers
 | **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de Consultar la información detallada de un artista |
 | **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de Consultar la información detallada de un coleccionista |
 | **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de Asociar un track a un álbum |
+| **Sistem**| No Funcional | Pruebas automatizadas: Test de accesibilidad | Identificar problemas de accesibilidad relacionados con textos, colores, imágenes y descripciones. |
+| **Sistem**| No Funcional | Pruebas manuales: Talkback | Identificar problemas de accesibilidad relacionados con textos, colores, imágenes y descripciones. |
   
 ## 2.5. Distribución de esfuerzo
 
@@ -153,7 +157,7 @@ NOTA: Los recursos computacionales se utilizarán en la misma medida que se ejec
 | **Día 2 – 28 de noviembre** | **1 hora por ingeniero** - Creación de pruebas E2E utilizando Compose Test para verificar las funcionalidades |
 | **Día 3 – 29 de noviembre** | **1 hora por ingeniero** -  Preparación de pruebas con Monkeys y Rippers sobre las 8 funcionalidades |
 | **Día 4 – 30 de noviembre** | **1 hora por ingeniero** -  Ejecución de pruebas Monkeys y Rippers |
-| **Día 5 – 1 de diciembre** | **1 hora por ingeniero 1 y 2** - Pruebas manuales sobre las 8 funcionalidades implementadas. **1 hora por ingeniero 3 y 4** - Ejecución y análisis de pruebas Monkeys y Rippers |
+| **Día 5 – 1 de diciembre** | **1 hora por ingeniero 1 y 2** - Pruebas manuales sobre las 8 funcionalidades implementadas y de accesibilidad. **1 hora por ingeniero 3 y 4** - Ejecución y análisis de pruebas Monkeys y Rippers |
 
 
 | **Recursos computacionales** | --|
@@ -164,4 +168,4 @@ NOTA: Los recursos computacionales se utilizarán en la misma medida que se ejec
 
 # 3. Análisis del desempeño
 
-Disponible en el perfilamiento: [Perfilamiento SP3)](https://github.com/sebsulloa/vinilos-4203-2023-15/wiki/Perfilamiento_SP03)
+Disponible en el perfilamiento: [Perfilamiento SP3](https://github.com/sebsulloa/vinilos-4203-2023-15/wiki/Perfilamiento_SP03)

@@ -153,7 +153,7 @@ NOTA: Los recursos computacionales se utilizarán en la misma medida que se ejec
 | **Día 2 – 28 de noviembre** | **1 hora por ingeniero** - Creación de pruebas E2E utilizando Compose Test para verificar las funcionalidades |
 | **Día 3 – 29 de noviembre** | **1 hora por ingeniero** -  Preparación de pruebas con Monkeys y Rippers sobre las 8 funcionalidades |
 | **Día 4 – 30 de noviembre** | **1 hora por ingeniero** -  Ejecución de pruebas Monkeys y Rippers |
-| **Día 5 – 1 de diciembre** | **1 hora por ingeniero 1 y 2** - Pruebas manuales sobre las funcionalidades implementadas en la segunda iteración en conjunto con la primera iteración. **1 hora por ingeniero 3 y 4** - Ejecución y análisis de pruebas Monkeys y Rippers |
+| **Día 5 – 1 de diciembre** | **1 hora por ingeniero 1 y 2** - Pruebas manuales sobre las 8 funcionalidades implementadas. **1 hora por ingeniero 3 y 4** - Ejecución y análisis de pruebas Monkeys y Rippers |
 
 
 | **Recursos computacionales** | --|

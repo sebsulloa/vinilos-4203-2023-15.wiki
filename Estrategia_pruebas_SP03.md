@@ -1,3 +1,4 @@
+
 # Estrategia de pruebas
 
 # 1. Aplicación Bajo Pruebas
@@ -59,6 +60,8 @@ Vinilos es una aplicación móvil que brinda a sus usuarios información musical
 Para la primera iteración de pruebas en el **sprint 1**, se contará con 4 horas diarias entre los días 30 de octubre y 3 de noviembre.
 ### Sprint 2
 Para la segunda iteración de pruebas en el **sprint 2**, se contará con 4 horas diarias entre los días 13 de noviembre y 17 de noviembre.
+### Sprint 3
+Para la tercera iteración de pruebas en el **sprint 3**, se contará con 4 horas diarias entre los días 20 de noviembre y 1 de diciembre.
   
 ## 2.3. Presupuesto para pruebas
 
@@ -104,6 +107,18 @@ En cuando a la especificación de los emuladores Android, se utilizarán en vers
 | **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de listar coleccionistas |
 | **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de Crear un álbum |
 | **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de Consultar la información detallada de un álbum |
+
+### Sprint 3
+| Nivel  | **Tipo** | **Técnica** | **Objetivo** |
+| --- | --- | --- | --- |
+| **Unidad** | Funcional  | Pruebas unitarias (Instrumentales) | Implementar pruebas unitarias para las funcionalidades: Consultar la información detallada de un artista, Consultar la información detallada de un coleccionista y Asociar un track a un álbum. Deben cubrir al menos el 40% del código correspondiente, con el fin de mejorar la calidad y la fiabilidad de la APP. |
+| **Integración** | Funcional  | Pruebas E2E,API de automatización: Compose Test  | Identificar errores en la funcionalidad de Consultar la información detallada de un artista|
+| **Integración** | Funcional  | Pruebas E2E,API de automatización: Compose Test | Identificar errores en la funcionalidad de Consultar la información detallada de un coleccionista |
+| **Integración** | Funcional  | Pruebas E2E,API de automatización: Compose Test | Identificar errores en la funcionalidad de Asociar un track a un álbum. |
+| **Integración** | Negativas | Pruebas de reconocimiento: Monkeys y Rippers |Identificar errores en las 8 funcionalidades desarrolladas en la aplicación|
+| **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de Consultar la información detallada de un artista |
+| **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de Consultar la información detallada de un coleccionista |
+| **Sistema** | Funcional | Pruebas manuales  | Identificar errores en la funcionalidad de Asociar un track a un álbum |
   
 ## 2.5. Distribución de esfuerzo
 
@@ -134,4 +149,4 @@ NOTA: Los recursos computacionales se utilizarán en la misma medida que se ejec
 
 # 3. Análisis del desempeño
 
-Disponible en el perfilamiento: https://github.com/sebsulloa/vinilos-4203-2023-15/wiki/Perfilamiento
+Disponible en el perfilamiento: [Perfilamiento SP3)](https://github.com/sebsulloa/vinilos-4203-2023-15/wiki/Perfilamiento_SP03)

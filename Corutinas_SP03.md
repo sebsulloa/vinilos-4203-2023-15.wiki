@@ -2,7 +2,7 @@
 
 Esencialmente, hicimos uso de las corutinas en los llamados al backend a través de la API tal y como se realizó en el Sprint 2. Estas implementaciones se ven reflejadas particularmente en dos lugares.
 
-**Las siguientes prácticas fueron utilizadas para evitar ANRs en la aplicación.**
+_**Las siguientes prácticas fueron utilizadas para evitar ANRs en la aplicación.**_
 
 1. Servicios: Uso de retrofit, sandwich y suspend
 
